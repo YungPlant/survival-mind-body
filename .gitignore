@@ -37,3 +37,10 @@ hs_err_pid*
 # Secrets
 *.env
 .env*
+
+# Profiling / crash logs
+replay_*.log
+*.hprof
+*.jfr
+*.launch
+logs/

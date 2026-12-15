@@ -13,7 +13,7 @@ loom {
 	splitEnvironmentSourceSets()
 
 	mods {
-		"advanced_sprint_stamina" {
+		"survival_mind_body" {
 			sourceSet sourceSets.main
 			sourceSet sourceSets.client
 		}
@@ -61,20 +61,14 @@ jar {
 	}
 }
 
-// In-game automated tests (Fabric client gametest API): ./gradlew runClientGameTest
-// Optional compatibility run with another mod jar: ./gradlew runClientGameTest -PextraTestMods=path/to/mod.jar
+// In-game automated tests (Fabric client gametest API), stamina + Mental Focus: ./gradlew runClientGameTest
 fabricApi {
 	configureTests {
 		createSourceSet = true
-		modId = "advanced_sprint_stamina_gametest"
+		modId = "survival_mind_body_gametest"
 		enableGameTests = false
 		enableClientGameTests = true
 		eula = true
 	}
 }
 
-if (project.hasProperty("extraTestMods")) {
-	dependencies {
-		gametestRuntimeOnly files(project.property("extraTestMods").toString().split(File.pathSeparator))
-	}
-}

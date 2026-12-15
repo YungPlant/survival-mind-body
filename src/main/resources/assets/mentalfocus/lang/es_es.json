@@ -1,0 +1,11 @@
+{
+	"commands.mentalfocus.get": "%s: Concentración mental %s%% (%s)",
+	"commands.mentalfocus.set": "Concentración mental fijada en %s%% para %s jugador(es)",
+	"commands.mentalfocus.add": "Concentración mental modificada en %s para %s jugador(es)",
+	"commands.mentalfocus.reload": "Configuración de Mental Focus recargada",
+	"mentalfocus.level.normal": "Concentrado",
+	"mentalfocus.level.moderate": "Algo cansado",
+	"mentalfocus.level.low": "Cansado",
+	"mentalfocus.level.critical": "Crítico",
+	"mentalfocus.level.exhausted": "Agotamiento mental"
+}

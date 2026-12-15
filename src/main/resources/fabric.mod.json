@@ -1,34 +1,43 @@
 {
 	"schemaVersion": 1,
-	"id": "advanced_sprint_stamina",
+	"id": "survival_mind_body",
 	"version": "${version}",
-	"name": "Advanced Sprint & Stamina",
-	"description": "Three movement speeds (walk, run, stamina sprint), a server-validated stamina system and a minimal animated stamina bar that stacks under other status bars such as Mental Focus.",
+	"name": "Survival Mind & Body",
+	"description": "Body and mind for survival: three movement speeds (walk, run, stamina sprint) with a server-validated stamina bar, and a Mental Focus stat that drains with sleeplessness, damage, danger, long expeditions and negative effects, recovers with sleep and rest, and progressively darkens, blurs and destabilizes your vision.",
 	"authors": [
-		"Advanced Sprint & Stamina contributors"
+		"Survival Mind & Body contributors"
 	],
 	"contact": {
-		"sources": "https://github.com/YungPlant/advanced-sprint-stamina",
-		"issues": "https://github.com/YungPlant/advanced-sprint-stamina/issues"
+		"sources": "https://github.com/YungPlant/survival-mind-body",
+		"issues": "https://github.com/YungPlant/survival-mind-body/issues"
 	},
 	"license": "MIT",
-	"icon": "assets/advanced_sprint_stamina/icon.png",
+	"icon": "assets/survival_mind_body/icon.png",
 	"environment": "*",
+	"provides": [
+		"advanced_sprint_stamina",
+		"mentalfocus"
+	],
 	"entrypoints": {
 		"main": [
-			"dev.advsprint.AdvancedSprintStamina"
+			"dev.advsprint.AdvancedSprintStamina",
+			"dev.mentalfocus.MentalFocus"
 		],
 		"client": [
-			"dev.advsprint.client.AdvancedSprintStaminaClient"
+			"dev.advsprint.client.AdvancedSprintStaminaClient",
+			"dev.mentalfocus.client.MentalFocusClient"
 		]
 	},
+	"mixins": [
+		{
+			"config": "mentalfocus.client.mixins.json",
+			"environment": "client"
+		}
+	],
 	"depends": {
 		"fabricloader": ">=0.20.1",
 		"minecraft": "~26.4",
 		"java": ">=25",
 		"fabric-api": "*"
-	},
-	"suggests": {
-		"mentalfocus": "*"
 	}
 }

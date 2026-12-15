@@ -1,15 +1,16 @@
 {
 	"schemaVersion": 1,
-	"id": "advanced_sprint_stamina_gametest",
-	"version": "1.0.0",
-	"name": "Advanced Sprint & Stamina - game tests",
+	"id": "survival_mind_body_gametest",
+	"version": "2.0.0",
+	"name": "Survival Mind & Body - game tests",
 	"environment": "*",
 	"entrypoints": {
 		"fabric-client-gametest": [
-			"dev.advsprint.gametest.StaminaClientGameTest"
+			"dev.advsprint.gametest.StaminaClientGameTest",
+			"dev.mentalfocus.test.MentalFocusClientGameTest"
 		]
 	},
 	"depends": {
-		"advanced_sprint_stamina": "*"
+		"survival_mind_body": "*"
 	}
 }
