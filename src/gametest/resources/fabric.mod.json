@@ -1,0 +1,15 @@
+{
+	"schemaVersion": 1,
+	"id": "advanced_sprint_stamina_gametest",
+	"version": "1.0.0",
+	"name": "Advanced Sprint & Stamina - game tests",
+	"environment": "*",
+	"entrypoints": {
+		"fabric-client-gametest": [
+			"dev.advsprint.gametest.StaminaClientGameTest"
+		]
+	},
+	"depends": {
+		"advanced_sprint_stamina": "*"
+	}
+}

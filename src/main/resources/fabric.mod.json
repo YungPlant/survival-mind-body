@@ -1,0 +1,34 @@
+{
+	"schemaVersion": 1,
+	"id": "advanced_sprint_stamina",
+	"version": "${version}",
+	"name": "Advanced Sprint & Stamina",
+	"description": "Three movement speeds (walk, run, stamina sprint), a server-validated stamina system and a minimal animated stamina bar that stacks under other status bars such as Mental Focus.",
+	"authors": [
+		"Advanced Sprint & Stamina contributors"
+	],
+	"contact": {
+		"sources": "https://github.com/YungPlant/advanced-sprint-stamina",
+		"issues": "https://github.com/YungPlant/advanced-sprint-stamina/issues"
+	},
+	"license": "MIT",
+	"icon": "assets/advanced_sprint_stamina/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"dev.advsprint.AdvancedSprintStamina"
+		],
+		"client": [
+			"dev.advsprint.client.AdvancedSprintStaminaClient"
+		]
+	},
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~26.4",
+		"java": ">=25",
+		"fabric-api": "*"
+	},
+	"suggests": {
+		"mentalfocus": "*"
+	}
+}
